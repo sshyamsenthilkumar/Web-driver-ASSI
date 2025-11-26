@@ -1,0 +1,60 @@
+package automation;
+
+import java.sql.Driver;
+
+import.org.openqa.selenium.WebDriver;
+import.org.openqa.selenium.chrome.ChromeDriver;
+
+
+public class selbrowseraction {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String expectedurl = "https://www.facebook.com/";
+		
+		WebDriver browser = new ChromeDriver();
+		Driver.Get("https://www.facebook.com/");
+		String actualurl = Driver.GetCurrentUrl();//get current url 
+		
+		System.out.println("Actual URL: " + actualurl);
+		if(actualurl.equals(expectedurl)) {
+			System.out.println("URL is matching, test case passed");
+			} else {
+				System.out.println("URL is not matching, test case failed");
+				Driver.Close();
+				
+			}
+
+	}
+
+}
+
+
+____________ X ______________
+
+
+package automation;
+
+import org.openqa.webdriver.By;
+import org.openqa.webdriver.WebDriver;
+import org.openqa.webdriver.edge.EdgeDriver;
+
+
+public class selbrowser {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver browser = new EdgeDriver();
+		String expectedurl = "https://www.Flipkart.com/";
+		Driver.get(url);
+		System.out.println("Actual URL: " + actualurl);
+		Close.browser();
+		
+		
+
+	}
+
+}
+
+
+
